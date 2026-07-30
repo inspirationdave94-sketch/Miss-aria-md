@@ -1,83 +1,108 @@
-# Miss-aria-md
-<div align="center">
-
 # 🌸 Miss Aria MD
 
-### ✨ The Next Generation AI WhatsApp Bot
+### 🤖 Your Smart AI WhatsApp Md Companion
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=FF69B4&center=true&vCenter=true&width=500&lines=Smart+AI+Assistant;Image+Generation;Image+Vision;Group+Moderation;Social+Media+Downloader;Fast+%26+Powerful" />
+> An advanced Multi-Device WhatsApp bot powered by AI, built with **Baileys**, featuring intelligent conversations, AI image generation, image recognition, social media tools, group moderation, games, utilities, and much more.
 
-<p>
-<a href="https://github.com/YOUR_USERNAME/Miss-aria-md/stargazers"><img src="https://img.shields.io/github/stars/YOUR_USERNAME/Miss-aria-md?style=for-the-badge&color=ff69b4"></a>
-<a href="https://github.com/YOUR_USERNAME/Miss-aria-md/network/members"><img src="https://img.shields.io/github/forks/YOUR_USERNAME/Miss-aria-md?style=for-the-badge&color=blue"></a>
-<a href="https://github.com/YOUR_USERNAME/Miss-aria-md/issues"><img src="https://img.shields.io/github/issues/YOUR_USERNAME/Miss-aria-md?style=for-the-badge&color=red"></a>
-<a href="https://github.com/YOUR_USERNAME/Miss-aria-md/blob/main/LICENSE"><img src="https://img.shields.io/github/license/YOUR_USERNAME/Miss-aria-md?style=for-the-badge&color=green"></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&pause=1000&color=FF69B4&center=true&vCenter=true&width=700&lines=Miss+Aria+MD;AI+Powered+WhatsApp+Bot;Image+Generation;Image+Vision;Smart+Coding+Assistant;Fast+%26+Powerful" />
 </p>
 
-</div>
+<p align="center">
+<img src="https://img.shields.io/github/stars/YOUR_USERNAME/Miss-aria-md?style=for-the-badge&color=ff69b4">
+<img src="https://img.shields.io/github/forks/YOUR_USERNAME/Miss-aria-md?style=for-the-badge&color=blue">
+<img src="https://img.shields.io/github/license/YOUR_USERNAME/Miss-aria-md?style=for-the-badge&color=green">
+<img src="https://img.shields.io/github/issues/YOUR_USERNAME/Miss-aria-md?style=for-the-badge&color=orange">
+</p>
 
 ---
 
-# 🌸 About
+# 🚀 Deploy Miss Aria MD
 
-**Miss Aria MD** is a powerful multi-device WhatsApp bot built with **Baileys**.
+## ① Fork Repository
 
-Powered by modern AI, Miss Aria isn't just another WhatsApp bot—she's your smart AI companion capable of chatting, generating images, understanding photos, downloading media, moderating groups, and much more.
-
-Designed to be **fast**, **beautiful**, and **feature-rich**.
+Fork this repository to your GitHub account.
 
 ---
 
-# ✨ Features
+## ② Generate Pair Code
 
-## 🤖 AI
+Generate your WhatsApp Pair Code using the official Miss Aria Pair Website.
 
-- 💬 Advanced AI Chat
-- 🧠 Better Memory
-- 🌍 Multi-language Support
+🌐 **Coming Soon**
+
+```
+https://miss-aria-pair.onrender.com
+```
+
+After generating your session, upload the generated **creds.json** into the **sessions/** folder.
+
+---
+
+## ③ Deploy Anywhere
+
+Miss Aria MD supports deployment on:
+
+- Render
+- Railway
+- VPS
+- Panel Hosting
+- Docker
+- Termux
+- Replit
+
+---
+
+# 🌟 Features
+
+## 🤖 Artificial Intelligence
+
+- 💬 Smart AI Chat
+- 🧠 Long-Term Memory
+- 🌍 Multi-Language Support
 - 💻 Coding Assistant
-- 📝 Code Explainer
-- 🔒 Code Obfuscator
-- 🖼 Image Generation
-- 👁 Image Vision
-- 📄 PDF Reading
-- 📷 OCR Text Recognition
+- 🔍 Code Debugging
+- 🔒 Code Obfuscation
+- 📖 Explain Code
+- 📄 PDF Reader
+- 📸 OCR Text Recognition
+
+---
+
+## 🎨 AI Image Tools
+
+- Image Generation
+- Image Vision
+- Anime Generation
+- AI Art
+- Remove Background
+- Image Enhancement
+- Blur Images
+- Pinterest Search
+- Sticker Creation
 
 ---
 
 ## 📥 Downloaders
 
-- 🎵 Spotify
-- 🎥 TikTok
-- 📸 Instagram
-- 📘 Facebook
-- ▶️ YouTube
-- 🎶 Music Search
-- 🎬 Video Search
+Supports downloading from:
 
----
-
-## 🖼 Image Tools
-
-- AI Image Generation
-- Remove Background
-- Enhance Images
-- Blur Images
-- Pinterest Search
-- Anime Images
-- Sticker Maker
-- Telegram Stickers
+- TikTok
+- Instagram
+- Facebook
+- Spotify
+- YouTube
+- Twitter/X
+- Pinterest
 
 ---
 
 ## 👥 Group Management
 
+- Anti-Link
+- Anti-Badword
+- Anti-Delete
 - Welcome & Goodbye
-- Anti Link
-- Anti Delete
-- Anti Badword
-- Mention System
-- Auto Tag
 - Promote
 - Demote
 - Kick
@@ -86,25 +111,27 @@ Designed to be **fast**, **beautiful**, and **feature-rich**.
 - Mute
 - Unmute
 - Warn System
-- Staff List
+- Mention System
+- Auto Tag
+- Group Settings
 
 ---
 
-## 🎮 Fun
+## 🎮 Fun Commands
 
 - Tic Tac Toe
-- Trivia
 - Hangman
+- Trivia
+- Meme
+- Joke
+- Quotes
+- Facts
 - Truth
 - Dare
 - Ship
-- Meme
-- Joke
-- Quote
-- Facts
-- Compliments
+- Character Rate
+- Compliment
 - Flirt
-- Character Rating
 
 ---
 
@@ -112,10 +139,10 @@ Designed to be **fast**, **beautiful**, and **feature-rich**.
 
 - Weather
 - News
+- QR Generator
+- URL Shortener
 - Translate
 - TTS
-- QR Scanner
-- URL Shortener
 - GitHub Search
 - Ping
 - Alive
@@ -126,15 +153,25 @@ Designed to be **fast**, **beautiful**, and **feature-rich**.
 
 # 📦 Installation
 
+Clone Repository
+
 ```bash
-git clone https://github.com/YOUR_USERNAME/Miss-aria-md.git
+git clone https://github.com/inspirationdave94-sketch/Miss-aria-md.git
+```
 
+Enter Project
+
+```bash
 cd Miss-aria-md
+```
 
+Install Packages
+
+```bash
 npm install
 ```
 
-Start the bot
+Start Bot
 
 ```bash
 npm start
@@ -142,147 +179,142 @@ npm start
 
 ---
 
-# 🔑 Environment Variables
+# ⚙ Environment Variables
 
-Create a `.env` file.
+Create a **.env** file.
 
 ```env
 SESSION_ID=
 
-PREFIX=/
+OWNER_NAME=
 
 OWNER_NUMBER=
 
-OWNER_NAME=
+PREFIX=/
 
 OPENAI_API_KEY=
 
+GEMINI_API_KEY=
+
 GROQ_API_KEY=
 
-GEMINI_API_KEY=
+MONGO_URI=
 
 PORT=3000
 ```
 
 ---
 
-# Pair Website
-
-Coming Soon
-
-```
-https://miss-aria-pair.onrender.com
-```
-
----
-
-# Dashboard
-
-Coming Soon
-
----
-
-# Mobile App
-
-🚧 Under Development
-
----
-
-# Website
-
-🚧 Under Development
-
----
-
-# Roadmap
-
-- AI Voice Assistant
-- AI Calls
-- Miss Aria Dashboard
-- Web Panel
-- Mobile App
-- Premium Plans
-- Better Memory
-- Plugin Store
-- Cloud Sync
-- Team Collaboration
-
----
-
-# Tech Stack
+# 💻 Tech Stack
 
 - Node.js
 - Baileys
-- Express
+- Express.js
 - MongoDB
 - Redis
 - React
 - TailwindCSS
+- OpenAI
+- Gemini
+- Groq
 
 ---
 
-# Support
+# 🌐 Upcoming Projects
 
-Telegram
+🚧 Miss Aria Website
 
-```
-https://t.me/F2BATECH
-```
+🚧 Miss Aria Pair Website
+
+🚧 Miss Aria Dashboard
+
+🚧 Miss Aria Android App
+
+🚧 Zuno AI Platform
+
+We're working hard to bring a complete AI ecosystem.
 
 ---
 
-# Developer
+# 📖 About
 
-### 👨‍💻 David Eze
+Miss Aria MD is more than just a WhatsApp bot.
+
+It combines modern Artificial Intelligence with powerful WhatsApp automation to help users chat smarter, generate AI images, understand photos, download media, moderate groups, and automate daily tasks.
+
+Whether you're a developer, content creator, student, or community owner, Miss Aria is designed to be your all-in-one AI assistant inside WhatsApp.
+
+---
+
+# ☕ Support
+
+If you enjoy Miss Aria MD, consider supporting the project by:
+
+⭐ Starring this repository
+
+🍴 Forking the project
+
+💜 Sharing it with friends
+
+---
+
+# 👨‍💻 Developer
+
+## David Eze (Dave Tech)
 
 Founder of **Zuno AI**
 
 - 🤖 AI Developer
-- 🌐 Full Stack Developer
-- 💻 Website Developer
+- 💻 Full Stack Developer
+- 🌐 Website Developer
 - 📱 Mobile App Developer
 - ☁ Backend Engineer
 
-Currently building:
+Current Projects
 
 - 🌸 Miss Aria AI
-- 🚀 Miss Aria MD
+- 🤖 Miss Aria MD
 - 🌐 Miss Aria Website
 - 📱 Miss Aria Mobile App
-- ⚡ Zuno AI Platform
+- 🚀 Zuno AI
 
 ---
 
-# Credits
+# 🙌 Credits
+
+Special thanks to:
 
 - Baileys
-- Node.js
-- MongoDB
 - OpenAI
 - Google Gemini
 - Groq
-- Contributors
+- Node.js Community
+- All Contributors
 
 ---
 
-# ⭐ Support The Project
+# ⚠ Disclaimer
 
-If you enjoy Miss Aria MD, don't forget to
+Miss Aria MD is an independent WhatsApp automation project created for educational and productivity purposes.
 
-⭐ Star this repository
+This project is **not affiliated with, endorsed by, or sponsored by WhatsApp or Meta**.
 
-🍴 Fork the project
-
-💖 Share it with your friends
+Use responsibly and comply with WhatsApp's Terms of Service. The developers are not responsible for misuse, account restrictions, or any damages resulting from the use of this software.
 
 ---
 
-<div align="center">
+# 📄 License
+
+Licensed under the **MIT License**.
+
+---
+
+<p align="center">
 
 ## 🌸 Miss Aria MD
 
-### *Your Smart AI Companion*
+### Your Smart AI Companion
 
 Made with ❤️ by **Dave Tech**
 
-</div>
+</p>
